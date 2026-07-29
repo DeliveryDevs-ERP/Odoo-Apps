@@ -1,0 +1,410 @@
+<div style="background: #81BD41; height: 6px; width: 100%;"></div>
+
+<!-- Hero -->
+<section class="oe_container" style="background: #000000; padding: 5.5rem 2rem; text-align: center; color: #ffffff;">
+    <div class="oe_row">
+        <div class="col-12">
+            <span style="border: 1px solid #81BD41; color: #81BD41; background: rgba(129, 189, 65, 0.10); padding: 0.5rem 1.2rem; font-weight: 600; font-size: 0.8rem; border-radius: 4px; text-transform: uppercase; letter-spacing: 1.5px; display: inline-block; margin-bottom: 1.5rem;">
+                Delivery-Based Sales Commission for Odoo
+            </span>
+            <h1 style="font-size: 3rem; font-weight: 800; color: #ffffff; line-height: 1.2; margin: 0 0 1rem 0; letter-spacing: -0.5px;">
+                Commission Management
+            </h1>
+            <p style="font-size: 1.3rem; max-width: 900px; margin: 0 auto; color: #b6c2cf; font-weight: 300; line-height: 1.6;">
+                Calculate employee commission from products that were actually delivered during the payroll period. Define simple unit-based slabs, connect every sale order with an employee, and let Odoo use completed outgoing deliveries to determine the final commission amount.
+            </p>
+            <div style="margin-top: 2.5rem;">
+                <span style="display: inline-block; width: 60px; height: 3px; background-color: #81BD41; border-radius: 2px;"></span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Introduction -->
+<section class="oe_container" style="padding: 4.5rem 2rem; max-width: 1150px; margin: 0 auto;">
+    <div class="oe_row">
+        <div class="col-12" style="padding: 1rem;">
+            <h2 style="color: #000000; font-size: 2rem; font-weight: 700; margin-bottom: 1.5rem;">
+                Pay Commission for Completed Business, Not Only Confirmed Orders
+            </h2>
+            <p style="font-size: 1.05rem; color: #475569; line-height: 1.75; margin-bottom: 1.2rem;">
+                A confirmed sales order does not always mean that the customer has received the products. A delivery can be delayed, completed in parts, or moved to another payroll period. If commission is calculated only from ordered quantities, the company may pay commission before the related stock has actually left the warehouse.
+            </p>
+            <p style="font-size: 1.05rem; color: #475569; line-height: 1.75; margin-bottom: 1.2rem;">
+                This module connects sales, inventory, employees, and payroll in one clear process. The salesperson is selected as an employee on the sales order. When Odoo processes a payslip, the calculation looks for completed outgoing stock moves linked to that employee's sale order lines and dated inside the payslip period. It then totals the delivered units and the delivered sales value.
+            </p>
+            <p style="font-size: 1.05rem; color: #000000; line-height: 1.75; font-weight: 600; border-left: 4px solid #81BD41; padding-left: 1rem; margin-bottom: 0;">
+                The result is a practical commission value based on delivered quantity multiplied by the sale order line unit price, followed by the percentage configured in the matching global commission slab.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Benefits -->
+<section class="oe_container" style="background-color: #f8fafc; padding: 5rem 2rem;">
+    <div style="max-width: 1150px; margin: 0 auto;">
+        <div class="oe_row" style="text-align: center; margin-bottom: 3rem;">
+            <div class="col-12">
+                <h2 style="color: #000000; font-size: 2.2rem; font-weight: 700; margin-bottom: 0.7rem;">A Simple and Controlled Commission Process</h2>
+                <p style="color: #64748b; font-size: 1.1rem; max-width: 760px; margin: 0 auto; line-height: 1.6;">
+                    Every part of the calculation uses records that your team already creates in Odoo.
+                </p>
+            </div>
+        </div>
+
+        <div class="oe_row" style="display: flex; flex-wrap: wrap; margin: 0 -0.75rem;">
+            <div class="col-lg-4 col-md-6" style="padding: 0.75rem;">
+                <div style="background: #ffffff; border: 1px solid #e2e8f0; border-top: 4px solid #81BD41; border-radius: 8px; padding: 2rem; height: 100%;">
+                    <div style="color: #81BD41; font-size: 2rem; font-weight: 800; margin-bottom: 0.8rem;">01</div>
+                    <h3 style="color: #000000; font-size: 1.25rem; font-weight: 700;">Employee on Sale Order</h3>
+                    <p style="color: #475569; line-height: 1.7; margin: 0;">Select the responsible employee directly on every sales order. Only active employees are available, helping users make a clear and valid assignment.</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" style="padding: 0.75rem;">
+                <div style="background: #ffffff; border: 1px solid #e2e8f0; border-top: 4px solid #81BD41; border-radius: 8px; padding: 2rem; height: 100%;">
+                    <div style="color: #81BD41; font-size: 2rem; font-weight: 800; margin-bottom: 0.8rem;">02</div>
+                    <h3 style="color: #000000; font-size: 1.25rem; font-weight: 700;">Delivered Quantity</h3>
+                    <p style="color: #475569; line-height: 1.7; margin: 0;">Count stock moves only when they are completed, outgoing, inside the payslip dates, and linked to a sale order assigned to the employee.</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" style="padding: 0.75rem;">
+                <div style="background: #ffffff; border: 1px solid #e2e8f0; border-top: 4px solid #81BD41; border-radius: 8px; padding: 2rem; height: 100%;">
+                    <div style="color: #81BD41; font-size: 2rem; font-weight: 800; margin-bottom: 0.8rem;">03</div>
+                    <h3 style="color: #000000; font-size: 1.25rem; font-weight: 700;">Global Slab Rate</h3>
+                    <p style="color: #475569; line-height: 1.7; margin: 0;">Compare total delivered units with the configured minimum and maximum limits, then apply the percentage from the matching slab.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Detailed working -->
+<section class="oe_container" style="padding: 5rem 2rem; max-width: 1150px; margin: 0 auto;">
+    <div class="oe_row" style="text-align: center; margin-bottom: 3.5rem;">
+        <div class="col-12">
+            <h2 style="color: #000000; font-size: 2.2rem; font-weight: 700;">Complete Working of the Module</h2>
+            <p style="color: #64748b; font-size: 1.1rem;">From commission setup to the final payslip result.</p>
+        </div>
+    </div>
+
+    <div class="oe_row" style="margin-bottom: 2rem; background: #ffffff; padding: 2.7rem 2.5rem; border-radius: 8px; border: 1px solid #e2e8f0;">
+        <div style="color: #81BD41; font-size: 0.85rem; font-weight: 800; letter-spacing: 1.5px; margin-bottom: 0.6rem;">STEP 01</div>
+        <h3 style="color: #000000; font-weight: 700; font-size: 1.5rem; margin: 0 0 1rem 0;">Create and Maintain the Global Commission Plan</h3>
+        <p style="color: #475569; font-size: 1.02rem; line-height: 1.75; margin-bottom: 1rem;">
+            Open the dedicated <strong style="color: #000000;">Commissions</strong> menu and access the commission plan. The design keeps one global plan so that all payroll calculations follow the same company-wide structure. Users maintain the existing plan instead of creating several competing plans.
+        </p>
+        <p style="color: #475569; font-size: 1.02rem; line-height: 1.75; margin: 0;">
+            The plan includes an active status and an editable list of slabs. Chatter tracking records changes to important fields, giving managers a useful history when rates or thresholds are updated.
+        </p>
+    </div>
+
+    <div class="oe_row" style="margin-bottom: 2rem; background: #ffffff; padding: 2.7rem 2.5rem; border-radius: 8px; border: 1px solid #e2e8f0;">
+        <div style="color: #81BD41; font-size: 0.85rem; font-weight: 800; letter-spacing: 1.5px; margin-bottom: 0.6rem;">STEP 02</div>
+        <h3 style="color: #000000; font-weight: 700; font-size: 1.5rem; margin: 0 0 1rem 0;">Define Unit Ranges and Commission Percentages</h3>
+        <p style="color: #475569; font-size: 1.02rem; line-height: 1.75; margin-bottom: 1rem;">
+            Add the minimum units, maximum units, and commission percentage for every slab. The slabs are automatically ordered by minimum units, which makes the configuration easy to review. A maximum value can be left empty when the slab should remain open-ended.
+        </p>
+        <div style="background: #f1f5f9; border-left: 4px solid #81BD41; padding: 1.2rem 1.4rem; color: #475569; line-height: 1.7;">
+            <strong style="color: #000000;">Example:</strong> 1–20 delivered units may earn 2%, 21–50 units may earn 3%, and 51 or more units may earn 5%. These values are only an example; your manager controls the actual limits and percentages.
+        </div>
+    </div>
+
+    <div class="oe_row" style="margin-bottom: 2rem; background: #ffffff; padding: 2.7rem 2.5rem; border-radius: 8px; border: 1px solid #e2e8f0;">
+        <div style="color: #81BD41; font-size: 0.85rem; font-weight: 800; letter-spacing: 1.5px; margin-bottom: 0.6rem;">STEP 03</div>
+        <h3 style="color: #000000; font-weight: 700; font-size: 1.5rem; margin: 0 0 1rem 0;">Assign the Responsible Employee on the Sales Order</h3>
+        <p style="color: #475569; font-size: 1.02rem; line-height: 1.75; margin-bottom: 1rem;">
+            A required <strong style="color: #000000;">Sales Person</strong> employee field is added to the sales order. This is an HR employee link, separate from the standard Odoo user field, and it is the main connection used by the payroll commission calculation.
+        </p>
+        <p style="color: #475569; font-size: 1.02rem; line-height: 1.75; margin: 0;">
+            The field only allows active employee records. Creating or opening employees from this field is disabled, so the sales user selects from employees that have already been properly maintained by the company.
+        </p>
+    </div>
+
+    <div class="oe_row" style="margin-bottom: 2rem; background: #ffffff; padding: 2.7rem 2.5rem; border-radius: 8px; border: 1px solid #e2e8f0;">
+        <div style="color: #81BD41; font-size: 0.85rem; font-weight: 800; letter-spacing: 1.5px; margin-bottom: 0.6rem;">STEP 04</div>
+        <h3 style="color: #000000; font-weight: 700; font-size: 1.5rem; margin: 0 0 1rem 0;">Complete the Customer Delivery</h3>
+        <p style="color: #475569; font-size: 1.02rem; line-height: 1.75; margin-bottom: 1rem;">
+            Continue with the standard Odoo sales and inventory workflow. Confirm the order, prepare the outgoing transfer, enter the delivered quantities, and validate the delivery. The module does not count draft, waiting, ready, or cancelled stock moves.
+        </p>
+        <p style="color: #475569; font-size: 1.02rem; line-height: 1.75; margin: 0;">
+            Because the calculation reads the completed quantity from the delivery move, partial deliveries are naturally handled. Only the quantity completed in the selected payroll date range contributes to that period's total.
+        </p>
+    </div>
+
+    <div class="oe_row" style="margin-bottom: 2rem; background: #ffffff; padding: 2.7rem 2.5rem; border-radius: 8px; border: 1px solid #e2e8f0;">
+        <div style="color: #81BD41; font-size: 0.85rem; font-weight: 800; letter-spacing: 1.5px; margin-bottom: 0.6rem;">STEP 05</div>
+        <h3 style="color: #000000; font-weight: 700; font-size: 1.5rem; margin: 0 0 1rem 0;">Collect Valid Deliveries During Payroll</h3>
+        <p style="color: #475569; font-size: 1.02rem; line-height: 1.75; margin-bottom: 1rem;">
+            When the commission salary rule is evaluated for an employee, Odoo searches stock moves connected to sale order lines for that employee. A move must meet all of the following conditions before it is included:
+        </p>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem;">
+            <div style="background: #f8fafc; padding: 1.2rem; border-radius: 6px; border: 1px solid #e2e8f0;"><strong style="color: #81BD41;">Employee Match</strong><br/><span style="color: #475569;">The linked sale order belongs to the employee on the payslip.</span></div>
+            <div style="background: #f8fafc; padding: 1.2rem; border-radius: 6px; border: 1px solid #e2e8f0;"><strong style="color: #81BD41;">Done Status</strong><br/><span style="color: #475569;">The stock move has been fully validated.</span></div>
+            <div style="background: #f8fafc; padding: 1.2rem; border-radius: 6px; border: 1px solid #e2e8f0;"><strong style="color: #81BD41;">Payslip Dates</strong><br/><span style="color: #475569;">The move date is inside the payslip start and end dates.</span></div>
+            <div style="background: #f8fafc; padding: 1.2rem; border-radius: 6px; border: 1px solid #e2e8f0;"><strong style="color: #81BD41;">Outgoing Move</strong><br/><span style="color: #475569;">Only customer-facing outbound shipments are counted.</span></div>
+        </div>
+    </div>
+
+    <div class="oe_row" style="background: #ffffff; padding: 2.7rem 2.5rem; border-radius: 8px; border: 1px solid #e2e8f0;">
+        <div style="color: #81BD41; font-size: 0.85rem; font-weight: 800; letter-spacing: 1.5px; margin-bottom: 0.6rem;">STEP 06</div>
+        <h3 style="color: #000000; font-weight: 700; font-size: 1.5rem; margin: 0 0 1rem 0;">Calculate Delivered Revenue and Final Commission</h3>
+        <p style="color: #475569; font-size: 1.02rem; line-height: 1.75; margin-bottom: 1.2rem;">
+            For every valid stock move, the system adds the completed quantity to the total units. It also multiplies that quantity by the linked sale order line's unit price and adds the result to delivered revenue. After all valid moves have been processed, total units are compared with the global slab limits.
+        </p>
+        <div style="background: #000000; padding: 1.5rem; border-radius: 6px; color: #ffffff; max-width: 780px; margin: 0 auto; text-align: center; border-left: 4px solid #81BD41;">
+            <div style="color: #b6c2cf; font-size: 0.9rem; margin-bottom: 0.5rem;">FINAL FORMULA</div>
+            <strong style="font-size: 1.2rem; color: #ffffff;">Commission = Delivered Revenue × (Applicable Commission Rate ÷ 100)</strong>
+        </div>
+    </div>
+</section>
+
+<!-- Screenshot Walkthrough -->
+<section class="oe_container" style="background-color: #f8fafc; padding: 5rem 2rem;">
+    <div style="max-width: 1150px; margin: 0 auto;">
+        <div class="oe_row" style="text-align: center; margin-bottom: 4rem;">
+            <div class="col-12">
+                <span style="display: inline-block; color: #81BD41; font-size: 0.85rem; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 0.7rem;">Visual Product Tour</span>
+                <h2 style="color: #000000; font-size: 2.2rem; font-weight: 700; margin-bottom: 1rem;">See the Complete Commission Workflow</h2>
+                <p style="color: #64748b; font-size: 1.1rem; line-height: 1.7; max-width: 820px; margin: 0 auto;">
+                    Follow these five screens to understand how commission settings, sales orders, customer deliveries, and payroll work together inside Odoo.
+                </p>
+            </div>
+        </div>
+
+        <!-- Screenshot 01 -->
+        <div class="oe_row" style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 2.5rem; margin-bottom: 3rem; box-shadow: 0 6px 18px rgba(0,0,0,0.04);">
+            <div class="col-12" style="margin-bottom: 1.7rem;">
+                <div style="display: flex; align-items: flex-start;">
+                    <span style="display: inline-block; min-width: 46px; height: 46px; line-height: 46px; text-align: center; background: #81BD41; color: #000000; border-radius: 50%; font-size: 1rem; font-weight: 800; margin-right: 1rem;">01</span>
+                    <div>
+                        <h3 style="color: #000000; font-size: 1.5rem; font-weight: 700; margin: 0 0 0.55rem 0;">Open the Commission Main Menu</h3>
+                        <p style="color: #475569; font-size: 1rem; line-height: 1.7; margin: 0;">
+                            After installing the module, a dedicated <strong style="color: #000000;">Commissions</strong> application appears on the Odoo main dashboard. Open this menu to access the commission configuration area and manage the Global Sales Commission Plan.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12" style="background: #000000; padding: 10px; border-radius: 8px; text-align: center;">
+                <img src="screenshots/01_commission_main_menu.png" alt="Odoo main dashboard showing the Commissions application" style="width: 100%; max-width: 1050px; height: auto; display: block; margin: 0 auto; border-radius: 5px;"/>
+            </div>
+        </div>
+
+        <!-- Screenshot 02 -->
+        <div class="oe_row" style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 2.5rem; margin-bottom: 3rem; box-shadow: 0 6px 18px rgba(0,0,0,0.04);">
+            <div class="col-12" style="margin-bottom: 1.7rem;">
+                <div style="display: flex; align-items: flex-start;">
+                    <span style="display: inline-block; min-width: 46px; height: 46px; line-height: 46px; text-align: center; background: #81BD41; color: #000000; border-radius: 50%; font-size: 1rem; font-weight: 800; margin-right: 1rem;">02</span>
+                    <div>
+                        <h3 style="color: #000000; font-size: 1.5rem; font-weight: 700; margin: 0 0 0.55rem 0;">Open the Global Plan and Configure Its Slabs</h3>
+                        <p style="color: #475569; font-size: 1rem; line-height: 1.7; margin: 0;">
+                            Open the <strong style="color: #000000;">Global Sales Commission</strong> record and define the commission levels in the Slabs tab. For every slab, enter the minimum units, maximum units, and commission percentage. Add or update the lines according to your company's approved sales commission policy.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12" style="background: #000000; padding: 10px; border-radius: 8px; text-align: center;">
+                <img src="screenshots/02_commission_slabs.png" alt="Odoo commission slab configuration screen" style="width: 100%; max-width: 1050px; height: auto; display: block; margin: 0 auto; border-radius: 5px;"/>
+            </div>
+        </div>
+
+        <!-- Screenshot 03 -->
+        <div class="oe_row" style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 2.5rem; margin-bottom: 3rem; box-shadow: 0 6px 18px rgba(0,0,0,0.04);">
+            <div class="col-12" style="margin-bottom: 1.7rem;">
+                <div style="display: flex; align-items: flex-start;">
+                    <span style="display: inline-block; min-width: 46px; height: 46px; line-height: 46px; text-align: center; background: #81BD41; color: #000000; border-radius: 50%; font-size: 1rem; font-weight: 800; margin-right: 1rem;">03</span>
+                    <div>
+                        <h3 style="color: #000000; font-size: 1.5rem; font-weight: 700; margin: 0 0 0.55rem 0;">Find the Delivery-Based Sales Commission Salary Rule</h3>
+                        <p style="color: #475569; font-size: 1rem; line-height: 1.7; margin: 0;">
+                            Go to <strong style="color: #000000;">Payroll &rarr; Configuration &rarr; Rules</strong>. The module provides a salary rule named <strong style="color: #000000;">Delivery-Based Sales Commission</strong> with the code <code>COMMISSION_DELIVERY</code>. It is initially assigned to the Default Structure Rules Set. Open this rule and assign it to the salary structure used by your employees.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12" style="background: #000000; padding: 10px; border-radius: 8px; text-align: center;">
+                <img src="screenshots/03_salary_rule_list.png" alt="Odoo Salary Rules list showing the Delivery-Based Sales Commission rule" style="width: 100%; max-width: 1050px; height: auto; display: block; margin: 0 auto; border-radius: 5px;"/>
+            </div>
+        </div>
+
+        <!-- Screenshot 04 -->
+        <div class="oe_row" style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 2.5rem; margin-bottom: 3rem; box-shadow: 0 6px 18px rgba(0,0,0,0.04);">
+            <div class="col-12" style="margin-bottom: 1.7rem;">
+                <div style="display: flex; align-items: flex-start;">
+                    <span style="display: inline-block; min-width: 46px; height: 46px; line-height: 46px; text-align: center; background: #81BD41; color: #000000; border-radius: 50%; font-size: 1rem; font-weight: 800; margin-right: 1rem;">04</span>
+                    <div>
+                        <h3 style="color: #000000; font-size: 1.5rem; font-weight: 700; margin: 0 0 0.55rem 0;">Change the Salary Structure on the Rule</h3>
+                        <p style="color: #475569; font-size: 1rem; line-height: 1.7; margin: 0;">
+                            In the salary rule form, find the <strong style="color: #000000;">Salary Structure</strong> field. Remove the default structure and select the structure used for your payroll, such as Regular Pay or another custom structure. Save the rule after making the change. This step is important because Odoo computes the rule only on payslips using a structure that contains it.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12" style="background: #000000; padding: 10px; border-radius: 8px; text-align: center;">
+                <img src="screenshots/04_salary_rule_structure.png" alt="Odoo salary rule form showing how to select the payroll salary structure" style="width: 100%; max-width: 1050px; height: auto; display: block; margin: 0 auto; border-radius: 5px;"/>
+            </div>
+        </div>
+
+        <!-- Screenshot 05 -->
+        <div class="oe_row" style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 2.5rem; box-shadow: 0 6px 18px rgba(0,0,0,0.04);">
+            <div class="col-12" style="margin-bottom: 1.7rem;">
+                <div style="display: flex; align-items: flex-start;">
+                    <span style="display: inline-block; min-width: 46px; height: 46px; line-height: 46px; text-align: center; background: #81BD41; color: #000000; border-radius: 50%; font-size: 1rem; font-weight: 800; margin-right: 1rem;">05</span>
+                    <div>
+                        <h3 style="color: #000000; font-size: 1.5rem; font-weight: 700; margin: 0 0 0.55rem 0;">Compute the Payslip and Review Sales Commission</h3>
+                        <p style="color: #475569; font-size: 1rem; line-height: 1.7; margin: 0;">
+                            Create the employee's salary slip with the correct payroll period and salary structure, then click <strong style="color: #000000;">Compute Sheet</strong>. Open the <strong style="color: #000000;">Salary Computation</strong> tab to see the Sales Commission line. Its amount is calculated automatically from the employee's completed outgoing deliveries, delivered sales value, payslip dates, and applicable global commission slab.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12" style="background: #000000; padding: 10px; border-radius: 8px; text-align: center;">
+                <img src="screenshots/05_salary_slip_computation.png" alt="Odoo Salary Computation tab showing the computed Sales Commission line" style="width: 100%; max-width: 1050px; height: auto; display: block; margin: 0 auto; border-radius: 5px;"/>
+            </div>
+        </div>
+
+        <div class="oe_row" style="margin-top: 2rem;">
+            <div class="col-12" style="background: rgba(129, 189, 65, 0.10); border-left: 4px solid #81BD41; padding: 1.2rem 1.4rem;">
+                <p style="color: #475569; line-height: 1.7; margin: 0;">
+                    <strong style="color: #000000;">Important setup note:</strong> The commission rule is supplied in the default salary structure. Before computing payroll, assign it to the salary structure used on your employees' payslips. Otherwise, the Sales Commission line will not appear in Salary Computation.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Example -->
+<section class="oe_container" style="background: #000000; padding: 5rem 2rem; color: #ffffff;">
+    <div style="max-width: 950px; margin: 0 auto;">
+        <div class="oe_row" style="text-align: center; margin-bottom: 2.5rem;">
+            <div class="col-12">
+                <h2 style="color: #ffffff; font-size: 2.1rem; font-weight: 700;">Easy Calculation Example</h2>
+                <p style="color: #b6c2cf; font-size: 1.05rem; line-height: 1.7;">
+                    The following example explains the calculation in simple numbers.
+                </p>
+            </div>
+        </div>
+        <div class="oe_row" style="background: #ffffff; border-radius: 8px; padding: 2.5rem; color: #475569;">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; margin-bottom: 2rem;">
+                <div style="background: #f8fafc; padding: 1.2rem; text-align: center; border-radius: 6px;"><strong style="display: block; color: #81BD41; font-size: 1.5rem;">30</strong>Delivered Units</div>
+                <div style="background: #f8fafc; padding: 1.2rem; text-align: center; border-radius: 6px;"><strong style="display: block; color: #81BD41; font-size: 1.5rem;">100.00</strong>Unit Price</div>
+                <div style="background: #f8fafc; padding: 1.2rem; text-align: center; border-radius: 6px;"><strong style="display: block; color: #81BD41; font-size: 1.5rem;">3%</strong>Matching Rate</div>
+            </div>
+            <p style="line-height: 1.75; margin-bottom: 0.7rem;"><strong style="color: #000000;">Delivered revenue:</strong> 30 × 100.00 = 3,000.00</p>
+            <p style="line-height: 1.75; margin-bottom: 0.7rem;"><strong style="color: #000000;">Applicable slab:</strong> The slab containing 30 delivered units gives a 3% rate.</p>
+            <p style="line-height: 1.75; margin: 0;"><strong style="color: #000000;">Final commission:</strong> 3,000.00 × 3% = <span style="color: #81BD41; font-weight: 800;">90.00</span></p>
+        </div>
+    </div>
+</section>
+
+<!-- Feature matrix -->
+<section class="oe_container" style="padding: 5rem 2rem; max-width: 1150px; margin: 0 auto;">
+    <div class="oe_row" style="text-align: center; margin-bottom: 3rem;">
+        <div class="col-12">
+            <h2 style="color: #000000; font-size: 2.1rem; font-weight: 700;">Key Module Capabilities</h2>
+        </div>
+    </div>
+    <div class="oe_row" style="display: flex; flex-wrap: wrap; margin: 0 -1rem;">
+        <div class="col-lg-6" style="padding: 0 1rem; flex: 1; min-width: 320px;">
+            <ul style="list-style: none; padding: 0; margin: 0; color: #475569;">
+                <li style="margin-bottom: 1.3rem; display: flex; align-items: flex-start;"><span style="color: #81BD41; margin-right: 0.8rem; font-weight: bold;">&#10003;</span><span><strong style="color: #000000;">Single Global Plan:</strong> Maintain one clear commission policy for the complete operation.</span></li>
+                <li style="margin-bottom: 1.3rem; display: flex; align-items: flex-start;"><span style="color: #81BD41; margin-right: 0.8rem; font-weight: bold;">&#10003;</span><span><strong style="color: #000000;">Flexible Slabs:</strong> Configure minimum units, maximum units, and commission percentage.</span></li>
+                <li style="margin-bottom: 1.3rem; display: flex; align-items: flex-start;"><span style="color: #81BD41; margin-right: 0.8rem; font-weight: bold;">&#10003;</span><span><strong style="color: #000000;">Employee-Based Sales:</strong> Link an active HR employee directly with each sale order.</span></li>
+                <li style="margin-bottom: 1.3rem; display: flex; align-items: flex-start;"><span style="color: #81BD41; margin-right: 0.8rem; font-weight: bold;">&#10003;</span><span><strong style="color: #000000;">Warehouse Assistance:</strong> Apply the current user's configured default warehouse when available.</span></li>
+            </ul>
+        </div>
+        <div class="col-lg-6" style="padding: 0 1rem; flex: 1; min-width: 320px;">
+            <ul style="list-style: none; padding: 0; margin: 0; color: #475569;">
+                <li style="margin-bottom: 1.3rem; display: flex; align-items: flex-start;"><span style="color: #81BD41; margin-right: 0.8rem; font-weight: bold;">&#10003;</span><span><strong style="color: #000000;">Delivery-Based Quantity:</strong> Count quantities from completed outgoing stock moves.</span></li>
+                <li style="margin-bottom: 1.3rem; display: flex; align-items: flex-start;"><span style="color: #81BD41; margin-right: 0.8rem; font-weight: bold;">&#10003;</span><span><strong style="color: #000000;">Period Control:</strong> Include delivery moves only within the payslip start and end dates.</span></li>
+                <li style="margin-bottom: 1.3rem; display: flex; align-items: flex-start;"><span style="color: #81BD41; margin-right: 0.8rem; font-weight: bold;">&#10003;</span><span><strong style="color: #000000;">Partial Delivery Support:</strong> Use the actual completed move quantity in the calculation.</span></li>
+                <li style="margin-bottom: 1.3rem; display: flex; align-items: flex-start;"><span style="color: #81BD41; margin-right: 0.8rem; font-weight: bold;">&#10003;</span><span><strong style="color: #000000;">Tracked Configuration:</strong> Follow important plan and slab changes through Odoo chatter.</span></li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- Important notes -->
+<section class="oe_container" style="background-color: #f8fafc; padding: 4.5rem 2rem;">
+    <div style="max-width: 1000px; margin: 0 auto;">
+        <h2 style="color: #000000; font-size: 1.9rem; font-weight: 700; text-align: center; margin-bottom: 2rem;">Designed for a Clear Operational Setup</h2>
+        <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 2.3rem;">
+            <p style="color: #475569; line-height: 1.75; margin-top: 0;">
+                This implementation is suitable for operations where each showroom or working context processes payroll against the active employee record and all employees follow one global slab structure.
+            </p>
+            <p style="color: #475569; line-height: 1.75;">
+                The commission salary rule must be configured in payroll so its result uses the delivered-unit and delivered-revenue calculation. Sale orders must contain the responsible employee, and customer deliveries must be validated correctly for their quantities to be counted.
+            </p>
+            <p style="color: #475569; line-height: 1.75; margin-bottom: 0;">
+                Accurate source data produces an accurate commission result: maintain slab ranges carefully, select the correct employee on every order, use the correct sale prices, and validate deliveries on the proper date.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- About DeliveryDevs -->
+<section class="oe_container" style="padding: 5rem 2rem; background: #ffffff;">
+    <div style="max-width: 1050px; margin: 0 auto;">
+        <div class="oe_row" style="text-align: center; margin-bottom: 3rem;">
+            <div class="col-12">
+                <span style="display: inline-block; color: #81BD41; font-size: 0.85rem; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 0.7rem;">Developed by DeliveryDevs</span>
+                <h2 style="color: #000000; font-size: 2.1rem; font-weight: 700; margin-bottom: 1rem;">Your Technology Partner for Reliable Business Solutions</h2>
+                <p style="color: #475569; font-size: 1.05rem; line-height: 1.75; max-width: 850px; margin: 0 auto;">
+                    DeliveryDevs is a global software development company that builds practical digital products and essential business technologies. Our team helps organizations improve daily operations through dependable software, thoughtful implementation, and solutions designed around real business needs.
+                </p>
+            </div>
+        </div>
+
+        <div class="oe_row" style="display: flex; flex-wrap: wrap; margin: 0 -0.75rem 2.5rem -0.75rem;">
+            <div class="col-lg-4 col-md-6" style="padding: 0.75rem;">
+                <div style="height: 100%; background: #f8fafc; border: 1px solid #e2e8f0; border-bottom: 4px solid #81BD41; border-radius: 8px; padding: 1.8rem;">
+                    <h3 style="color: #000000; font-size: 1.2rem; font-weight: 700; margin: 0 0 0.8rem 0;">Odoo Services</h3>
+                    <p style="color: #475569; line-height: 1.7; margin: 0;">Business-focused Odoo implementation, customization, workflow automation, integration, and ongoing technical support.</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" style="padding: 0.75rem;">
+                <div style="height: 100%; background: #f8fafc; border: 1px solid #e2e8f0; border-bottom: 4px solid #81BD41; border-radius: 8px; padding: 1.8rem;">
+                    <h3 style="color: #000000; font-size: 1.2rem; font-weight: 700; margin: 0 0 0.8rem 0;">Software Development</h3>
+                    <p style="color: #475569; line-height: 1.7; margin: 0;">Web, mobile, SaaS, API, AI, machine learning, IoT, and application modernization services for growing organizations.</p>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6" style="padding: 0.75rem;">
+                <div style="height: 100%; background: #f8fafc; border: 1px solid #e2e8f0; border-bottom: 4px solid #81BD41; border-radius: 8px; padding: 1.8rem;">
+                    <h3 style="color: #000000; font-size: 1.2rem; font-weight: 700; margin: 0 0 0.8rem 0;">Technology Operations</h3>
+                    <p style="color: #475569; line-height: 1.7; margin: 0;">DevOps, cybersecurity, staff augmentation, and project consultancy services that support stable and secure operations.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="oe_row">
+            <div class="col-12" style="background: #000000; border-radius: 8px; padding: 2.5rem; text-align: center;">
+                <h3 style="color: #81BD41; font-size: 1.5rem; font-weight: 700; margin: 0 0 0.8rem 0;">Build Better Business Workflows with DeliveryDevs</h3>
+                <p style="color: #cbd5e1; line-height: 1.7; max-width: 760px; margin: 0 auto 1.3rem auto;">
+                    Whether you need a focused Odoo module, a complete ERP implementation, or a custom software solution, our team can help turn your operational requirements into a dependable system.
+                </p>
+                <p style="margin: 0; color: #ffffff; font-size: 1rem;">
+                    <strong>Website:</strong> <a href="https://deliverydevs.com" target="_blank" style="color: #81BD41; text-decoration: none;">deliverydevs.com</a>
+                    <span style="color: #64748b; margin: 0 0.7rem;">|</span>
+                    <strong>Email:</strong> <a href="mailto:hello@deliverydevs.com" style="color: #81BD41; text-decoration: none;">hello@deliverydevs.com</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<section class="oe_container" style="background: #000000; color: #ffffff; padding: 4rem 2rem; text-align: center;">
+    <div style="max-width: 850px; margin: 0 auto;">
+        <h3 style="color: #81BD41; font-size: 1.7rem; font-weight: 700; margin: 0 0 1rem 0;">Make Every Delivered Unit Count</h3>
+        <p style="color: #b6c2cf; font-size: 1.05rem; line-height: 1.7; margin: 0;">
+            Bring sales performance, completed customer deliveries, commission slabs, and payroll calculation together in one straightforward Odoo workflow.
+        </p>
+    </div>
+</section>
+
+<section class="oe_container" style="padding: 2.5rem 2rem; text-align: center; background-color: #ffffff; border-top: 1px solid #e2e8f0;">
+    <div class="oe_row">
+        <div class="col-12">
+            <p style="font-size: 1rem; color: #000000; font-weight: 600; margin: 0 0 0.5rem 0;">Commission Management for Odoo</p>
+            <p style="font-size: 0.85rem; color: #94a3b8; margin: 0;">Delivery-Based Sales Commission &bull; Employee Assignment &bull; Global Slab Calculation</p>
+        </div>
+    </div>
+</section>

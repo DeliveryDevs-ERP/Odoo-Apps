@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="global_commission_plan" model="commission.plan">
+            <field name="name">Global Sales Commission</field>
+        </record>
+    </data>
+</odoo>

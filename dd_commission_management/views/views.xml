@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_order_form_inherit_commission" model="ir.ui.view">
+        <field name="name">sale.order.form.inherit.commission</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='payment_term_id']" position="after">
+                <field name="employee_id" string="Sales Person" options="{'no_open': True, 'no_create': True}"/>
+            </xpath>
+        </field>
+    </record>
+    <record id="view_commission_plan_list" model="ir.ui.view">
+        <field name="name">commission.plan.list</field>
+        <field name="model">commission.plan</field>
+        <field name="arch" type="xml">
+            <list create="0" delete="0">
+                <field name="name"/>
+                <field name="active"/>
+            </list>
+        </field>
+    </record>
+    <record id="view_commission_plan_form" model="ir.ui.view">
+        <field name="name">commission.plan.form</field>
+        <field name="model">commission.plan</field>
+        <field name="arch" type="xml">
+            <form create="false" delete="false">
+                <sheet>
+                    <widget name="web_ribbon" title="Non Active" bg_color="text-bg-danger" invisible="active"/>
+                    <widget name="web_ribbon" title="Active" bg_color="text-bg-success" invisible="not active"/>
+                    <div class="oe_title">
+                        <h1>
+                            <field name="name" placeholder="e.g. Monthly Sales Plan"/>
+                        </h1>
+                    </div>
+                    <notebook>
+                        <page string="Slabs">
+                            <field name="slab_ids">
+                                <list editable="bottom">
+                                    <field name="min_units"/>
+                                    <field name="max_units"/>
+                                    <field name="commission_rate"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+    <record id="view_commission_slab_list" model="ir.ui.view">
+        <field name="name">commission.plan.slab.list</field>
+        <field name="model">commission.plan.slab</field>
+        <field name="arch" type="xml">
+            <list create="0" delete="0">
+                <field name="min_units"/>
+                <field name="max_units"/>
+                <field name="commission_rate" widget="percentage"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_commission_slab_form" model="ir.ui.view">
+        <field name="name">commission.plan.slab.form</field>
+        <field name="model">commission.plan.slab</field>
+        <field name="arch" type="xml">
+            <form string="Global Commission Plan" create="0" delete="0">
+                <sheet>
+                    <group>
+                        <field name="min_units"/>
+                        <field name="max_units"/>
+                        <field name="commission_rate"/>
+                    </group>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+    <record id="action_commission_plan" model="ir.actions.act_window">
+        <field name="name">Commission Plan</field>
+        <field name="res_model">commission.plan</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <menuitem id="menu_commission_root" name="Commissions" sequence="10" web_icon="dd_commission_management,static/description/icon.png"/>
+    <menuitem id="menu_commission_plan" name="Plan"
+              parent="menu_commission_root" action="action_commission_plan"/>
+
+</odoo>
