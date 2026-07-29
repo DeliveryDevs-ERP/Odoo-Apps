@@ -39,5 +39,5 @@
     'installable': True,
     'application': True,
     'auto_install': False,
-    'license': 'OEEL-1', # Odoo Enterprise Edition License
+    'license': 'OPL-1', # Odoo Enterprise Edition License
 }
