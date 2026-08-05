@@ -30,6 +30,7 @@
         'account',
         'sale_management'
     ],
+    'images': ['static/description/icon.png'],
     'data': [
         'security/ir.model.access.csv',
         'data/data.xml',
